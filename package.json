@@ -36,6 +36,7 @@
   "deploy": "gh-pages -d build",
   "build": "react-scripts build",
   "test": "react-scripts test",
+  "test:firebase": "node --test tests/*.test.js",
   "eject": "react-scripts eject"
  },
  "eslintConfig": {
