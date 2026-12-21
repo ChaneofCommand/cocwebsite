@@ -2,6 +2,9 @@ import React, { useEffect, useState } from "react";
 import ReactPlayer from "react-player";
 import LoadFromTop from "../../../Hooks/LoadFromTop";
 import { getStorage, ref, listAll, getDownloadURL } from "firebase/storage";
+//In celebration of the collaboration between bape and kid super, 
+// chane of command was enlisted for a kickoff event and retail displays at various stores.
+//
 import {
   Heading,
   Underline,
@@ -42,7 +45,7 @@ import { MdArrowForwardIos, MdArrowBackIos, MdClose } from "react-icons/md";
 
 import { storage } from "../../Firebase/firebase"; 
 const BapeXKidSuper = () => {
-  console.log("BapeXKidSuper component rendering - Updated version Oct 29, 2024...");
+  console.log("BapeXKidSuper component rendering...");
   const [images, setImages] = useState([]);
 
   const photoPaths = [
@@ -159,13 +162,13 @@ const BapeXKidSuper = () => {
                 <DataContainer>
                   <DataDiv>
                     <BoldH1>CLIENT:</BoldH1>
-                    <DataH1>Kidsuper</DataH1>
+                    <DataH1>A Bathing Ape & Kidsuper</DataH1>
                   </DataDiv>
 
                   <DataDiv>
                     <BoldH1>LOCATION:</BoldH1>
                     <DataH1>
-                      158 Roebling ST <br></br> Brooklyn, NY
+                      Kidsuper Studios <br></br> Brooklyn, NY
                     
                     </DataH1>
                   </DataDiv>
@@ -177,7 +180,7 @@ const BapeXKidSuper = () => {
 
                   <DataDiv>
                     <BoldH1>DURATION:</BoldH1>
-                    <DataH1>2pm-5pm</DataH1>
+                    <DataH1> 3 Sessions between 5pm-10pm</DataH1>
                   </DataDiv>
 
                   <DataDiv>
@@ -188,13 +191,13 @@ const BapeXKidSuper = () => {
                   <DataDiv>
                     <BoldH1>TALENT:</BoldH1>
                     <DataH1>
-                    Kidsuper AKA Colm Dillane
+                    Kidsuper & DJ Omar
                     </DataH1>
                   </DataDiv>
                 </DataContainer>
-
                 <Subtitle2>
-                  <span style={{ FontWeight: "bold" }}>I</span>n collboration with Bape, Kidsuper AKA Colm Dillane hosted a screenprinting class at their Brooklyn location in April 2025. During this class, invited infleuncers were able to select iconic Bape and Kidsuper prints which they got to learn how to apply themselves to Bape tshirts or any Bape clothing items that they brought with them from Dillane himself. Attendees were also able to get custom Bape tshirts printed in house by master screenprinters.
+                    
+                  <span style={{ FontWeight: "bold" }}>I</span>n collboration with Bape, Kidsuper AKA Colm Dillane hosted a screenprinting class. During this class, invited infleuncers were able to select iconic Bape and Kidsuper prints which they got to learn how to apply themselves to Bape tshirts or any Bape clothing items that they brought with them from Dillane himself. Attendees were also able to get custom Bape tshirts printed in house by master screenprinters.
                 </Subtitle2>
                 <PressLinks>
                   <PLBox>

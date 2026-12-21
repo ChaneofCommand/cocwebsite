@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import ReactPlayer from "react-player";
 import LoadFromTop from "../../../Hooks/LoadFromTop";
 import { getStorage, ref, listAll, getDownloadURL } from "firebase/storage";
+//find USA today article
 import {
   Heading,
   Underline,
@@ -133,30 +134,30 @@ const WNBA = () => {
                   {" "}
                   <DataDiv>
                     {" "}
-                    <BoldH1>CLIENT:</BoldH1> <DataH1>WNBA/Joan Studios</DataH1>{" "}
+                    <BoldH1>CLIENT:</BoldH1> <DataH1>WNBA</DataH1>{" "}
                   </DataDiv>{" "}
                   <DataDiv>
                     {" "}
                     <BoldH1>LOCATION:</BoldH1>{" "}
                     <DataH1>
                       {" "}
-                      Brooklyn Bridge Park and parks across North America + The
+                      Opening Event - Brooklyn Bridge Park {"\n"} National Campaign - state and city parks across North America and The
                       Netherlands{" "}
                     </DataH1>{" "}
                   </DataDiv>{" "}
                   <DataDiv>
                     {" "}
                     <BoldH1>AGENCY:</BoldH1>{" "}
-                    <DataH1>Chane of Command and Joan Studios</DataH1>{" "}
+                    <DataH1>Joan Studios - Creative agency {"\n"} Chane of Command - Production</DataH1>{" "}
                   </DataDiv>{" "}
                   <DataDiv>
                     {" "}
-                    <BoldH1>DURATION:</BoldH1> <DataH1>3pm - 6pm</DataH1>{" "}
+                    <BoldH1>DURATION:</BoldH1> <DataH1> Date Launch Event 3pm - 6pm {"\n"} National Campaign - ongoing</DataH1>{" "}
                   </DataDiv>{" "}
                   <DataDiv>
                     {" "}
                     <BoldH1>AUDIENCE:</BoldH1>{" "}
-                    <DataH1>Line'Em Up participants and WNBA fans</DataH1>{" "}
+                    <DataH1>Female basketball players</DataH1>{" "}
                   </DataDiv>{" "}
                   <DataDiv>
                     {" "}
