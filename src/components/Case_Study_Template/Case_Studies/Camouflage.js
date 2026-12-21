@@ -207,7 +207,7 @@ const Camouflage = () => {
 
                 <Subtitle2>
                   <span style={{ FontWeight: "bold" }}>I</span>n the fall of 2025, the grand Four Freedoms Memorial situated at the tip of the Four Freedoms State Park on Roosevelt Island, was entirely wreathed in a layer of camouflage. Designed by Renowned contemporary artitst Aiweiwei; "Camouflage" seeks to convey the modern nuances of war.
-                   Relating pets left behind in war, and cats left behind at the cat sanctuary on Roosevelt island, Aiweiwei's "Camouflauge" is comprised of several different images of cats rather than abstract shapes. The hallowed setting of the morial to Roosevelt's Four Freedomns: of speech, from fear, of worship, and from want; Coupled with a Ukranian proverb "Кому війна, кому мати рідна" which says for some people, war is war; for others, war is the dear mother'
+                   Relating pets left behind in war, to cats left behind at the cat sanctuary on Roosevelt island, Aiweiwei's "Camouflauge" is comprised of several different images of cats rather than abstract shapes. The hallowed setting of the memorial to Roosevelt's Four Freedomns: of speech, from fear, of worship, and from want; Coupled with a Ukranian proverb "Кому війна, кому мати рідна" which says for some people, war is war; for others, war is the dear mother'
                    brings to light the duality of war, where some profit and many suffer and at what cost. The exhibit also had an interactive experience for guests, who were welcome to write positive messages on the back of colorful ribbons, each printed with one of the four freedoms, which they could then themselves tie onto the camouflage for all to see.
                 </Subtitle2>
                 <PressLinks>
