@@ -13,6 +13,8 @@ const Hunter = () => (
       { label: "Audience", value: "General Public & one VIP event" },
       { label: "Talent", value: "Local artisans for shoe custimization station" },
     ]}
+    photoFolder="Hunter"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "Hunter/HUNTER1.JPG",
       "Hunter/HUNTER10.jpg",
@@ -35,6 +37,7 @@ const Hunter = () => (
       "Hunter/HUNTER8.jpg",
       "Hunter/HUNTER9.jpg",
     ]}
+    */
   >
     In celebration of
     their Autumn/Winter 2022 line, World of Hunter (Sandra
@@ -42,12 +45,14 @@ const Hunter = () => (
     the role) CoC managed a partnership with the brand and
     Nordstrom to pop-up in 36 stores nationwide, creating an
     engaging and exciting experience for customers during peak
-    season, November 2022 through January 2023. Retail displays
+    season, November 2022 through January 2023.<br />
+    Retail displays
     were customized to hIghlight the brand's signature
     red/white/black stripe and textiles from the brand's products
     (rubber, sherpa, puffer, cording & ropes) throughout. An
     interactive photo moment highlighting the brand's
-    personalization campaign was an audience favorite. CoC also
+    personalization campaign was an audience favorite.<br />
+    CoC also
     managed an amplified pop-up including a boot customization
     station and custom catering for A Night at Nordstrom (the
     store's annual VIP event) and four weekends leading up to the

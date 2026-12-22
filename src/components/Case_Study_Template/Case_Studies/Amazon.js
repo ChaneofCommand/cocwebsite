@@ -13,11 +13,7 @@ const Amazon = () => (
       { label: "Audience", value: "UnBoxed and Ad Week badge holders including a live Broadcast" },
       { label: "Talent", value: "Anderson .Paak and the Free Nationals, Natasha Diggs & Soul in the Horn, DJ Toy" },
     ]}
-    photos={[
-      "AmazonAds/AA1.png",
-      "AmazonAds/AA2.jpg",
-      "AmazonAds/AA3.jpg",
-    ]}
+    photoFolder="AmazonAds"
   >
     Amazon Ads and Ad
     Week — the world's premier event for the marketing,

@@ -20,6 +20,8 @@ const Accenture = () => (
       },
     ]}
     videos={["Videos/Accenture_Ideas_For_Change.mp4"]}
+    photoFolder="Accenture"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "Accenture/acc243.png",
       "Accenture/acc244.png",
@@ -42,6 +44,7 @@ const Accenture = () => (
       "Accenture/acc264.png",
       "Accenture/acc265.png",
     ]}
+    */
   >
     Coming out of the
     pandemic, IT services and consulting firm Accenture & their
@@ -49,7 +52,8 @@ const Accenture = () => (
     an innovative art installation experience at its new U.S.
     innovation hub in New York City, aimed at encouraging
     collaboration and incentivizing workers to return to the
-    office. The project, dubbed “Building Ideas For Change,”
+    office.<br />
+    The project, dubbed “Building Ideas For Change,”
     utilized cutting-edge design and technology in creating an
     interactive sculpture that allows guests to leave ideas that
     can then be tracked in the installation as they blossom into

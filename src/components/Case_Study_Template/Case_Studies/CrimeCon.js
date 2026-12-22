@@ -37,6 +37,8 @@ const CrimeCon = () => (
       },
     ]}
     videos={["Videos/CrimeCon.mp4"]}
+    photoFolder="CrimeCon"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "CrimeCon/652f0c9444b989ede36a11a1_highres_MUN6126-p-500.jpg",
       "CrimeCon/652f0c9467a32b3750a12ac6_highres_MUN6651-p-500.jpg",
@@ -67,8 +69,9 @@ const CrimeCon = () => (
       "CrimeCon/highres_NJP4412-1920w.webp",
       "CrimeCon/highres_MUN7464-6fc3e07e-1920w.webp",
     ]}
+    */
   >
-    After a year off for the pandemic, Crime Con were ready to come back bigger than ever — and with more attendees and new compliance standards, that meant more than doubling their previous footprint.
+    After a year off for the pandemic, Crime Con were ready to come back bigger than ever — and with more attendees and new compliance standards, that meant more than doubling their previous footprint.<br />
     CoC managed advance and on-site Guest Registration, the festival's C19 Compliance Plan, and various sponsors in the Partnership Village, which included a “Podcast Alley,“and various build-outs and activations.  On Site CoC also manage various VIP events, helped wrangle the festival's largest talent roster to date, and assisted with stage management and show calling some of the panels.
   </CaseStudyPage>
 );

@@ -12,6 +12,8 @@ const Markforged = () => (
       { label: "Duration", value: "1 Day" },
       { label: "Audience", value: "Private; Broadcast" },
     ]}
+    photoFolder="Markforged"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "Markforged/250_2.jpg",
       "Markforged/250_3.jpg",
@@ -41,6 +43,7 @@ const Markforged = () => (
       "Markforged/Markforged8.jpg",
       "Markforged/Markforged9.jpg",
     ]}
+    */
   >
     To celebrate 3D
     printing and manufacturing company Markforged’s listing on the

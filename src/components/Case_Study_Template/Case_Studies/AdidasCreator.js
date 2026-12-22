@@ -30,6 +30,8 @@ const AdidasCreator = () => (
       },
     ]}
     videos={["Videos/SITW.mp4"]}
+    photoFolder="AdidasCreator"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "AdidasCreator/D5LZr-CWAAIzutg.jpg",
       "AdidasCreator/D5Mk7ogWkAAArG-.jpg",
@@ -46,6 +48,7 @@ const AdidasCreator = () => (
       "AdidasCreator/SITW19_AryaCollective_0427_153932_KaylaReefer.jpg",
       "AdidasCreator/SITW19_AryaCollective_0427_153115_KaylaReefer.jpg",
     ]}
+    */
   >
     BBWG Live hired
     partners CoC and Baskin Events to help bring the adidas
@@ -53,14 +56,15 @@ const AdidasCreator = () => (
     in the Water festival to life. CoC oversaw logistics for the
     activation, centered around a custom pop-up basketball court
     on the Virginia Beach boardwalk that was free and open to the
-    public. Programming included opportunities to shoot hoops with
+    public.<br />
+    Programming included opportunities to shoot hoops with
     celebrity participants (Pusha T, D.R.A.M.); boardwalk stage;
     multiple activation areas for consumers to participate. A
     dance competition featuring ten crews, selected and judged by
     Beyoncé choreographer Jacquel Knight, battled it out for a
     spot to perform at the festival with Pharrell; Other
     activities included court challenges on the beach basketball
-    court, tote and sandal customization stations; and panels.
+    court, tote and sandal customization stations; and panels.<br />
     While challenges included a hurricane, which reduced the
     festival duration from three days to two, the activation
     proved so impactful that a petition to keep the basketball

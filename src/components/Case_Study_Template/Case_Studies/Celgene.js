@@ -12,11 +12,7 @@ const Celgene = () => (
       { label: "Duration", value: "Semi-permanent" },
       { label: "Audience", value: "In-house Celgene team" },
     ]}
-    photos={[
-      "Celgene/03012017 Celgene 6445.jpg",
-      "Celgene/03012017+Celgene+5836.jpg",
-      "Celgene/03012017Celgene5682.jpg",
-    ]}
+    photoFolder="Celgene"
   >
     Global
     bio-pharmaceutical company Celgene tapped CoC and our partner

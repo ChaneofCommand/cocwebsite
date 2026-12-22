@@ -9,6 +9,7 @@ import { animateScroll as scroll } from "react-scroll";
 import { FaBars } from "react-icons/fa";
 import { animated, useSpring } from 'react-spring';
 import "./nav.css";
+import { galleryFilters } from "../Gallery/filters";
 
 import {
   Nav,
@@ -107,7 +108,7 @@ const Navbar = ({ toggle }) => {
           </Column2>
           <Column3 />
           <Column4>
-            <MobileIcon onClick={toggle}>
+            <MobileIcon type="button" aria-label="Open menu" aria-haspopup="dialog" onClick={toggle}>
               <FaBars />
             </MobileIcon>
             <NavMenu>
@@ -117,16 +118,11 @@ const Navbar = ({ toggle }) => {
 
                 {shouldRender && (<AnimatedDropDown style={animation}>
         <DropUl>
-                <DropListItem  to="/" onClick={() => { handleClick("All"); handleDrop();}}>All</DropListItem>
-                  <DropListItem  onClick={() => { handleClick("Art Installation"); handleDrop(); }}>Art Installation</DropListItem>
-                  <DropListItem  onClick={() => { handleClick("Buildout"); handleDrop(); }}>Buildout</DropListItem>
-                  <DropListItem onClick={() => { handleClick("Design"); handleDrop();}}>Design</DropListItem>
-                  <DropListItem onClick={() => { handleClick("Special Event Planning"); handleDrop();}}>Event Planning</DropListItem>
-                  <DropListItem onClick={() => { handleClick("Executive Producer"); handleDrop();}}>Executive Producer</DropListItem>
-                  <DropListItem onClick={() => { handleClick("Media/Press"); handleDrop();}}>Media/Press</DropListItem>
-                  <DropListItem onClick={() => { handleClick("Operations"); handleDrop();}}>Operations</DropListItem>
-                  <DropListItem onClick={() => { handleClick("Staffing"); handleDrop();}}>Staffing</DropListItem>
-                  <DropListItem onClick={() => { handleClick("Talent Wrangling"); handleDrop();}}>Talent Wrangling</DropListItem>
+          {galleryFilters.map(({ label, keyword }) => (
+            <DropListItem key={keyword} onClick={() => { handleClick(keyword); handleDrop(); }}>
+              {label}
+            </DropListItem>
+          ))}
         </DropUl>
   </AnimatedDropDown>)}
                 

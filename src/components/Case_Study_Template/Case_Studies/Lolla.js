@@ -12,16 +12,7 @@ const Lolla = () => (
       { label: "Duration", value: "4 Days" },
       { label: "Audience", value: "Lollapalooza attendants" },
     ]}
-    photos={[
-      "GrubHubXLolla/LOLLA2.jpg",
-      "GrubHubXLolla/LOLLA4.jpg",
-      "GrubHubXLolla/LOLLA5.jpg",
-      "GrubHubXLolla/LOLLA6.jpg",
-      "GrubHubXLolla/LOLLA7.jpg",
-      "GrubHubXLolla/lolla1new.jpg",
-      "GrubHubXLolla/lollanew2.jpg",
-      "GrubHubXLolla/lollanew3.jpg",
-    ]}
+    photoFolder="GrubHubXLolla"
   >
     As a title stage
     sponsor of Lollapalooza, GrubHub consulted with us to create a

@@ -4,7 +4,7 @@ import CaseStudyPage from "../CaseStudy/CaseStudyPage";
 const BapeXKidSuper = () => (
   <CaseStudyPage
     title="bape x kidsuper screen printing class"
-    heroImage="BapeXKidSuper/Bape1.jpg"
+    heroImage="BapeXKidSuper/76608184683__0658E548-EE5E-45C7-9EC2-506DCB5F2B6D.png"
     details={[
       { label: "Client", value: "A Bathing Ape & Kidsuper" },
       { label: "Location", value: <>Kidsuper Studios<br />Brooklyn, NY</> },
@@ -24,11 +24,7 @@ const BapeXKidSuper = () => (
       },
     ]}
     videos={["Videos/BapeXKidSuper/Bapevid1.mp4", "Videos/BapeXKidSuper/Bapevid2.mp4"]}
-    photos={[
-      "BapeXKidSuper/Bape1.jpg",
-      "BapeXKidSuper/Bape2.jpg",
-      "BapeXKidSuper/Bape3.jpg",
-    ]}
+    photoFolder="BapeXKidSuper"
   >
     In collboration with Bape, Kidsuper AKA Colm Dillane hosted a screenprinting class. During this class, invited infleuncers were able to select iconic Bape and Kidsuper prints which they got to learn how to apply themselves to Bape tshirts or any Bape clothing items that they brought with them from Dillane himself. Attendees were also able to get custom Bape tshirts printed in house by master screenprinters.
   </CaseStudyPage>

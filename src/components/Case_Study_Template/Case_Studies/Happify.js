@@ -12,11 +12,14 @@ const Happify = () => (
       { label: "Duration", value: "Summer 2021 (10x)" },
       { label: "Audience", value: "New Yorkers (Free admission)" },
     ]}
+    photoFolder="Happify"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "Happify/Happify3.jpg",
       "Happify/Happify2.png",
       "Happify/Happify1.jpg",
     ]}
+    */
   >
     To help spread
     awareness for their app, Happify enlisted CoC to identify and

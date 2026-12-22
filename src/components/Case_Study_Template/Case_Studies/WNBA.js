@@ -4,7 +4,7 @@ import CaseStudyPage from "../CaseStudy/CaseStudyPage";
 const WNBA = () => (
   <CaseStudyPage
     title="Line'Em Up"
-    heroImage="WNBA/wnbaimg1.png"
+    heroImage="WNBA/DSCF3458.webp"
     details={[
       { label: "Client", value: "WNBA" },
       { label: "Location", value: <>Opening Event - Brooklyn Bridge Park<br />National Campaign - state and city parks across North America and The Netherlands</> },
@@ -36,9 +36,7 @@ const WNBA = () => (
       },
     ]}
     videos={["Videos/WNBA/WNBA1.mp4", "Videos/WNBA/WNBA2.mp4"]}
-    photos={[
-      "WNBA/wnbaimg1.png",
-    ]}
+    photoFolder="WNBA"
   >
     The WNBA's Line'Em
     Up initiative, seeks to inspire young women across North

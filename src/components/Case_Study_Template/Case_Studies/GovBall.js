@@ -12,28 +12,7 @@ const GovBall = () => (
       { label: "Duration", value: "1 Day" },
       { label: "Audience", value: "Gov Ball attendants" },
     ]}
-    photos={[
-      "GrubHubXGovBall/GOV1.jpg",
-      "GrubHubXGovBall/GOV10.jpg",
-      "GrubHubXGovBall/GOV11.jpg",
-      "GrubHubXGovBall/GOV12.jpg",
-      "GrubHubXGovBall/GOV13.jpg",
-      "GrubHubXGovBall/GOV14.jpg",
-      "GrubHubXGovBall/GOV15.jpg",
-      "GrubHubXGovBall/GOV16.jpg",
-      "GrubHubXGovBall/GOV17.jpg",
-      "GrubHubXGovBall/GOV18.jpg",
-      "GrubHubXGovBall/GOV19.jpg",
-      "GrubHubXGovBall/GOV2.jpg",
-      "GrubHubXGovBall/GOV20.jpg",
-      "GrubHubXGovBall/GOV3.jpg",
-      "GrubHubXGovBall/GOV4.jpg",
-      "GrubHubXGovBall/GOV5.jpg",
-      "GrubHubXGovBall/GOV6.jpg",
-      "GrubHubXGovBall/GOV7.jpg",
-      "GrubHubXGovBall/GOV8.jpg",
-      "GrubHubXGovBall/GOV9.jpg",
-    ]}
+    photoFolder="GrubHubXGovBall"
   >
     As a title stage
     sponsor of The Governors Ball Music Festival, GrubHub

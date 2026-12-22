@@ -12,11 +12,7 @@ const NorthFace = () => (
       { label: "Duration", value: "2 WEEKS" },
       { label: "Audience", value: "TNF SHOPPERS/OWNERS;" },
     ]}
-    photos={[
-      "TheNorthFace/NF1.jpg",
-      "TheNorthFace/NF2.jpg",
-      "TheNorthFace/NF3.jpg",
-    ]}
+    photoFolder="TheNorthFace"
   >
     CoC worked with key retail
     partner, Dick’s House of Sport, to amplify the message of The North

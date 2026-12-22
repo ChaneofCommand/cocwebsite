@@ -28,6 +28,8 @@ const GoogleP = () => (
         url: "https://9to5google.com/2018/11/02/google-pixel-3-pop-up/",
       },
     ]}
+    photoFolder="GooglePixel"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "GooglePixel/FullSizeRender-4.JPG",
       "GooglePixel/FullSizeRender-2.JPG",
@@ -38,6 +40,7 @@ const GoogleP = () => (
       "GooglePixel/Renderings_LA_4.png",
       "GooglePixel/Renderings_LA_5.png",
     ]}
+    */
   >
     Sights of Sound,
     an interactive photo experience guided by the Google Pixel 3,

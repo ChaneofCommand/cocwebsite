@@ -20,6 +20,8 @@ const AdidasConcepts = () => (
         url: "https://www.kicksonfire.com/adidas-x-concepts-store-boston/",
       },
     ]}
+    photoFolder="AdidasConcepts"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "AdidasConcepts/3AB84A64-5AFC-4EC0-A875-B475B2D24132.JPG",
       "AdidasConcepts/Copy of F5830F30-2336-4340-9CEA-BE09AAEB2B08.JPG",
@@ -46,6 +48,7 @@ const AdidasConcepts = () => (
       "AdidasConcepts/adidas-concepts-recap.jpeg",
       "AdidasConcepts/adidas_x_cncpts_01_hero.jpeg",
     ]}
+    */
   >
     Sneaker boutique
     CONCEPTS and Adidas teamed to open a co-branded retail space

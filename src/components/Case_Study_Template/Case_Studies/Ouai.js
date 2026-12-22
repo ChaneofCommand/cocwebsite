@@ -29,6 +29,8 @@ const Ouai = () => (
         url: "https://www.popsugar.com/beauty/ouai-launches-anti-frizz-sheets-44365086",
       },
     ]}
+    photoFolder="Ouai"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "Ouai/IMG_8338.JPG",
       "Ouai/IMG_8337.JPG",
@@ -37,6 +39,7 @@ const Ouai = () => (
       "Ouai/IMG_8347.JPG",
       "Ouai/IMG_8412 copy 3.JPG",
     ]}
+    */
   >
     CoC worked with
     haircare, bodycare and fragrance brand Ouai to produce a press

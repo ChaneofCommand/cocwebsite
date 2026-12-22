@@ -13,6 +13,8 @@ const BOP = () => (
       { label: "Audience", value: "Theater: Private; Times Square: General Public" },
       { label: "Talent", value: "Margot Robbie, Ewan McGregor, Rosie Perez, Jurnee Smollett, Mary Elizabeth Winstead" },
     ]}
+    photoFolder="BOP"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "BOP/BOP1.jpeg",
       "BOP/BOP10.jpeg",
@@ -35,6 +37,7 @@ const BOP = () => (
       "BOP/BOP7.jpeg",
       "BOP/BOP20.jpg",
     ]}
+    */
   >
     CoC produced the
     premiere cast screening, customizing the movie theater and

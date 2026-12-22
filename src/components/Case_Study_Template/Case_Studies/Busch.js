@@ -12,6 +12,8 @@ const Busch = () => (
       { label: "Duration", value: "10 days" },
       { label: "Audience", value: "Treework guests" },
     ]}
+    photoFolder="Busch"
+    /* Original photo order. Uncomment to use it instead of photoFolder.
     photos={[
       "Busch/BB1.jpg",
       "Busch/BB3.jpg",
@@ -21,6 +23,7 @@ const Busch = () => (
       "Busch/BB8.jpg",
       "Busch/BB9.jpg",
     ]}
+    */
   >
     TREEWORK, a
     custom, remote communal work space in the wild. With

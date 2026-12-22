@@ -1,91 +1,86 @@
-import styled from 'styled-components';
-import {Link} from 'react-router-dom' ;
+import styled, { css } from 'styled-components';
+import {Link, NavLink} from 'react-router-dom' ;
 import {FaTimes} from 'react-icons/fa'
+import {MdKeyboardArrowDown} from 'react-icons/md'
 
-export const SidebarContainer = styled.aside`
+export const Backdrop = styled.div`
   position: fixed;
-  z-index: 999;
-  width: 30%; /* Fixed 30% width as requested */
-  height: 100vh;
-  background: white;
-  display: flex;
-  flex-direction: column;
-  top: 0;
-  right: 0;
-  font-family: 'Open Sans', sans-serif;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: rgba(100, 107, 100, 0.4) 0px 0.5rem 0.625rem;
-  opacity: ${({ isOpen }) => (isOpen ? '1' : '0')};
-  visibility: ${({ isOpen }) => (isOpen ? 'visible' : 'hidden')};
-  transform: ${({ isOpen }) => (isOpen ? 'translateX(0)' : 'translateX(100%)')};
+  inset: 0;
+  z-index: 998;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: ${({ $isOpen }) => ($isOpen ? 1 : 0)};
+  visibility: ${({ $isOpen }) => ($isOpen ? 'visible' : 'hidden')};
+  transition: opacity 0.3s ease, visibility 0s linear ${({ $isOpen }) => ($isOpen ? '0s' : '0.3s')};
 
   @media screen and (min-width: 48.0625rem) { /* 769px */
     display: none;
   }
 
-  @media screen and (max-width: 31.25rem) { /* 500px */
-    width: 35%; /* Slightly wider on smaller screens for usability */
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+`;
+
+export const SidebarContainer = styled.aside`
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 999;
+  width: min(80vw, 20rem);
+  height: 100vh;
+  height: 100dvh; /* excludes the browser bars on phones */
+  box-sizing: border-box;
+  padding: 1rem 1.5rem;
+  padding-top: calc(1rem + env(safe-area-inset-top));
+  padding-right: calc(1.5rem + env(safe-area-inset-right));
+  padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background: white;
+  font-family: 'Open Sans', sans-serif;
+  visibility: ${({ $isOpen }) => ($isOpen ? 'visible' : 'hidden')};
+  transform: ${({ $isOpen }) => ($isOpen ? 'translateX(0)' : 'translateX(100%)')};
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    visibility 0s linear ${({ $isOpen }) => ($isOpen ? '0s' : '0.3s')};
+
+  @media screen and (min-width: 48.0625rem) { /* 769px */
+    display: none;
   }
 
-  @media screen and (max-width: 26.25rem) { /* 420px */
-    width: 40%; /* Even wider on very small screens */
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
   }
-
-  @media screen and (max-height: 31.25rem) { /* 500px height */
-    width: 25%; /* Narrower on short screens */
-  }
-`
+`;
 
 export const CloseIcon = styled(FaTimes)`
+  font-size: 1.5rem;
+`;
+
+export const CloseButton = styled.button`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-end;
+  flex-shrink: 0;
+  width: 3rem; /* comfortable touch target */
+  height: 3rem;
+  margin-right: -0.75rem; /* lines the X up with the menu's right edge */
+  padding: 0;
+  border: none;
+  background: none;
   color: black;
-  font-size: clamp(1.375rem, 4vw, 1.875rem); /* Fluid sizing: 22px - 30px */
   cursor: pointer;
-  transition: all 0.2s ease-in-out;
-  flex-shrink: 0; /* Prevent shrinking */
-  margin-left: auto; /* Push to the right but respect container padding */
-  margin-right: 1.5rem; /* Increased margin from the right edge */
 
   &:hover {
     color: #87ceeb;
-    transform: scale(1.1);
   }
 
-  @media screen and (max-width: 31.25rem) { /* 500px */
-    font-size: clamp(1.25rem, 4vw, 1.5rem); /* 20px - 24px */
-    margin-right: 1.5rem;
-  }
-
-  @media screen and (max-height: 31.25rem) { /* 500px height */
-    font-size: clamp(1.375rem, 4vw, 1.5625rem); /* 22px - 25px */
-    margin-right: 1.25rem;
-  }
-
-  @media screen and (max-width: 26.25rem) { /* 420px */
-    font-size: clamp(1.25rem, 3.5vw, 1.5rem);
-    margin-right: 1.5rem;
+  &:focus-visible {
+    outline: 0.125rem solid #87ceeb;
   }
 `;
-export const Icon = styled.div`
-  font-size: 2rem;
-  cursor: pointer;
-  margin-top: 1rem; /* Reduced and converted to rem */
-  width: 100%;
-  display: flex;
-  justify-content: flex-end; /* Align to right */
-  box-sizing: border-box;
 
-  @media screen and (max-width: 31.25rem) { /* 500px */
-    margin-top: 1.125rem;
-  }
-
-  @media screen and (max-height: 31.25rem) { /* 500px height */
-    margin-top: 0.875rem;
-  }
-
-  @media screen and (max-width: 26.25rem) { /* 420px */
-    margin-top: 1.25rem;
-  }
-`;
 export const TopContainer = styled.div`
   position: relative;
   width: 100%;
@@ -120,21 +115,11 @@ export const SidebarWrapper = styled.div`
   overflow-y: auto;
   padding: 0;
 `
-export const SidebarMenu = styled.div`
+export const SidebarMenu = styled.nav`
   display: flex;
-  width: 100%;
   flex-direction: column;
-  margin-top: clamp(3rem, 8vh, 5rem); /* Reduced top margin */
-  flex: 1;
-  
-  @media screen and (max-height: 31.25rem) { /* 500px height */
-    margin-top: clamp(2rem, 6vh, 3rem);
-  }
-
-  @media screen and (max-width: 26.25rem) { /* 420px */
-    margin-top: clamp(2.5rem, 7vh, 4rem);
-  }
-`
+  margin-top: clamp(0.5rem, 6vh, 3rem);
+`;
 
 export const Underline = styled.hr`
   border: none;
@@ -144,62 +129,107 @@ export const Underline = styled.hr`
   opacity: 0.6;
 `
 
-export const SidebarLink = styled(Link)`
+// Shared by the page links and the SELECTS dropdown button
+const menuRow = css`
   display: flex;
-  width: 100%;
-  font-size: clamp(1rem, 3.5vw, 1.375rem); /* Fluid sizing: 16px - 22px */
-  line-height: 1.4;
-  color: #333;
   align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  font-family: 'Open Sans', sans-serif;
-  font-weight: 500;
-  min-height: 2.75rem; /* Touch-friendly minimum */
-  padding: 0.5rem 1rem; /* Reduced padding */
-  text-decoration: none;
-  border-bottom: 0.0625rem solid #f0f0f0; /* 1px */
-  transition: all 0.2s ease-in-out;
-  position: relative;
+  flex-shrink: 0;
+  min-height: 3.5rem;
+  border-bottom: 1px solid black;
+  color: black;
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+  transition: color 0.2s ease-in-out;
 
-  &:hover,
-  &:focus {
-    background-color: #f8f9fa;
-    color: #000;
-    outline: none;
+  &:hover {
+    color: #87ceeb;
   }
 
   &:focus-visible {
-    box-shadow: inset 0 0 0 0.125rem #87ceeb; /* 2px */
+    outline: 0.125rem solid #87ceeb;
+    outline-offset: 0.125rem;
   }
 
-  &:active {
-    background-color: #e9ecef;
-    transform: translateY(0.0625rem); /* 1px */
+  @media screen and (max-height: 31.25rem) { /* 500px height, phones held sideways */
+    min-height: 3rem;
   }
+`;
 
-  @media screen and (max-width: 31.25rem) { /* 500px */
-    font-size: clamp(0.875rem, 3vw, 1.125rem); /* 14px - 18px */
-    min-height: 2.5rem;
-    padding: 0.4375rem 0.875rem; /* Reduced padding */
-  }
+// Black square marking the current page or filter
+const currentMarker = css`
+  content: '';
+  flex-shrink: 0;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-left: auto;
+  background: black;
+`;
 
-  @media screen and (max-height: 31.25rem) { /* 500px height */
-    font-size: clamp(0.9375rem, 3.2vw, 1.1875rem); /* 15px - 19px */
-    min-height: 2.25rem;
-    padding: 0.375rem 0.75rem; /* Reduced padding */
-  }
-
-  @media screen and (max-width: 26.25rem) { /* 420px */
-    padding: 0.375rem 0.75rem; /* Reduced padding */
-  }
-`
-export const SidebarDiv = styled.div`
+const plainButton = css`
   width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+`;
+
+export const SidebarLink = styled(NavLink)`
+  ${menuRow}
+  text-decoration: none;
+
+  &.active::after {
+    ${currentMarker}
+  }
+`;
+
+export const SelectsButton = styled.button`
+  ${plainButton}
+  ${menuRow}
+  justify-content: space-between;
+`;
+
+export const SelectsArrow = styled(MdKeyboardArrowDown)`
+  margin-right: -0.375rem; /* lines the arrow up with the row's right edge */
+  font-size: 1.5rem;
+  transform: ${({ $isOpen }) => ($isOpen ? 'rotate(180deg)' : 'none')};
+  transition: transform 0.2s ease-in-out;
+`;
+
+export const FilterList = styled.ul`
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0.5rem 0 0.5rem 1rem;
+  border-bottom: 1px solid black;
+  list-style: none;
+
+  &[hidden] {
+    display: none;
+  }
+`;
+
+export const FilterButton = styled.button`
+  ${plainButton}
   display: flex;
-  flex-direction: column;
-  flex: 1;
-`
+  align-items: center;
+  min-height: 2.75rem; /* comfortable touch target */
+  color: black;
+  font-size: 1rem;
+
+  &[aria-current]::after {
+    ${currentMarker}
+  }
+
+  &:hover {
+    color: #87ceeb;
+  }
+
+  &:focus-visible {
+    outline: 0.125rem solid #87ceeb;
+  }
+`;
+
 export const SideBtnWrap = styled.div`
   display: flex;
   justify-content: center;

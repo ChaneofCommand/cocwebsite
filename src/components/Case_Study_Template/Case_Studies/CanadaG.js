@@ -12,34 +12,7 @@ const CanadaG = () => (
       { label: "Duration", value: "Multiple Pop-Ups Over 3 Months" },
       { label: "Audience", value: "General Public" },
     ]}
-    photos={[
-      "CanadaGoose/CG-3servings.jpg",
-      "CanadaGoose/CG-Ambassador.jpg",
-      "CanadaGoose/CG-customers.jpg",
-      "CanadaGoose/CG-kids.jpg",
-      "CanadaGoose/CG-line-wide.jpg",
-      "CanadaGoose/CG-serving-customers.jpg",
-      "CanadaGoose/CG-single-serving.jpg",
-      "CanadaGoose/CG-sorbet-full.jpg",
-      "CanadaGoose/CG-sunshine-scooping.jpg",
-      "CanadaGoose/Canada Goose Cart 1.jpg",
-      "CanadaGoose/Canada Goose Cart 10.jpg",
-      "CanadaGoose/Canada Goose Cart 11.jpg",
-      "CanadaGoose/Canada Goose Cart 14.jpg",
-      "CanadaGoose/Canada Goose Cart 17.jpg",
-      "CanadaGoose/Canada Goose Cart 2.jpg",
-      "CanadaGoose/Canada Goose Cart 22.jpg",
-      "CanadaGoose/Canada Goose Cart 23.jpg",
-      "CanadaGoose/Canada Goose Cart 24.jpg",
-      "CanadaGoose/Canada Goose Cart 25.jpg",
-      "CanadaGoose/Canada Goose Cart 26.jpg",
-      "CanadaGoose/Canada Goose Cart 27.jpg",
-      "CanadaGoose/Canada Goose Cart 29.jpg",
-      "CanadaGoose/Canada Goose Cart 3.jpg",
-      "CanadaGoose/Canada Goose Cart 4.jpg",
-      "CanadaGoose/Canada Goose Cart 5.jpg",
-      "CanadaGoose/CanadaGooseCart21.jpg",
-    ]}
+    photoFolder="CanadaGoose"
   >
     Canada Goose
     engaged Chane of Command to create ‘surprise and delight’

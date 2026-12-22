@@ -3,13 +3,19 @@ import { MdArrowForwardIos, MdArrowBackIos, MdClose } from "react-icons/md";
 import { Imagebox, Image, Forward, Back, Close, Ratio } from "../Case_Study_Template";
 import styles from "../Case_Studies/CaseStudyTemplate.module.css";
 import useFirebaseUrls from "./useFirebaseUrls";
+import useFirebaseFolder from "./useFirebaseFolder";
 
 /**
  * Photo grid with a full-screen lightbox (click a photo to open it).
- * photos: Firebase Storage paths, e.g. ["KITH/KITH1.jpg", "KITH/KITH2.jpg"].
+ * photoFolder: Firebase Storage folder, e.g. "KITH". Shows every image in it.
+ * photos: optional list of paths, e.g. ["KITH/KITH2.jpg", "KITH/KITH1.jpg"].
+ *   Used instead of photoFolder when a specific order or selection is needed.
  */
-const PhotoGallery = ({ photos = [], title = "Case study" }) => {
-  const images = useFirebaseUrls(photos);
+const PhotoGallery = ({ photoFolder, photos = [], title = "Case study" }) => {
+  const hasPhotoList = photos.length > 0;
+  const listedImages = useFirebaseUrls(photos);
+  const folderImages = useFirebaseFolder(hasPhotoList ? null : photoFolder);
+  const images = hasPhotoList ? listedImages : folderImages;
   const [current, setCurrent] = useState(0);
   const [open, setOpen] = useState(false);
 

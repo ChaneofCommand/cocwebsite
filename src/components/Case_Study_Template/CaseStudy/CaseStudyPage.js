@@ -6,7 +6,6 @@ import {
   Column1,
   Column2,
   Column3,
-  Subtitle2,
   AboutWrapper,
   AboutWrapper2,
   ColumnA1,
@@ -16,6 +15,7 @@ import {
 } from "../Case_Study_Template";
 import { PageWrapper, HeroSection } from "./CaseStudyPage.styles";
 import useFirebaseUrls from "./useFirebaseUrls";
+import CaseStudyDescription from "./CaseStudyDescription";
 import CaseStudyDetails from "./CaseStudyDetails";
 import PressLinkList from "./PressLinkList";
 import VideoSection from "./VideoSection";
@@ -30,12 +30,14 @@ import PhotoGallery from "./PhotoGallery";
  *     details={[{ label: "Client", value: "KITH" }]}
  *     pressLinks={[{ label: "Hypebeast", url: "https://..." }]}   // optional
  *     videos={["Videos/KITH/kith1.mp4"]}           // optional
- *     photos={["KITH/KITH1.jpg", "KITH/KITH2.jpg"]}
+ *     photoFolder="KITH"                           // shows every image in the folder
  *   >
- *     Description text goes here.
+ *     Description text goes here. Use <br /> to start a new paragraph.
  *   </CaseStudyPage>
  *
- * All image and video paths are Firebase Storage paths.
+ * All image and video paths are Firebase Storage paths. To show photos in a
+ * specific order, pass photos={["KITH/KITH2.jpg", "KITH/KITH1.jpg"]}, which
+ * is used instead of photoFolder.
  */
 const CaseStudyPage = ({
   title,
@@ -43,6 +45,7 @@ const CaseStudyPage = ({
   details = [],
   pressLinks = [],
   videos = [],
+  photoFolder,
   photos = [],
   children,
 }) => {
@@ -62,7 +65,7 @@ const CaseStudyPage = ({
               <Heading>{title}</Heading>
               <Underline />
               <CaseStudyDetails details={details} />
-              <Subtitle2>{children}</Subtitle2>
+              <CaseStudyDescription>{children}</CaseStudyDescription>
               <PressLinkList links={pressLinks} />
               <VideoSection videos={videos} />
             </Column2>
@@ -76,6 +79,7 @@ const CaseStudyPage = ({
         <ColumnA1 />
         <ColumnA2B>
           <PhotoGallery
+            photoFolder={photoFolder}
             photos={photos}
             title={typeof title === "string" ? title : "Case study"}
           />

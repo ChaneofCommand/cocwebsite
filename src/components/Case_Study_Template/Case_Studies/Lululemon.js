@@ -15,31 +15,14 @@ const Lululemon = () => (
     pressLinks={[
       {
         label: "Essence",
-        url: "https://hellobeautiful.com/3977907/lululemon-bodyweat-wundermost/",
+        url: "https://www.essence.com/lifestyle/living-well-lululemon-bodywear-collection/",
       },
       {
         label: "Hello Beautiful",
-        url: "https://www.billboard.com/culture/product-recommendations/hip-hop-til-infinity-exhibition-how-get-tickets-1235554519/",
+        url: "https://hellobeautiful.com/3977907/lululemon-bodyweat-wundermost/",
       },
     ]}
-    photos={[
-      "LululemonWundermost/411A2440.jpg",
-      "LululemonWundermost/411A2520.jpg",
-      "LululemonWundermost/411A2569.jpg",
-      "LululemonWundermost/411A2725-Enhanced-NR-brighter_PR.jpg",
-      "LululemonWundermost/411A2815.jpg",
-      "LululemonWundermost/411A3435.jpg",
-      "LululemonWundermost/411A3485-Enhanced-NR.jpg",
-      "LululemonWundermost/411A3503-Enhanced-NR.jpg",
-      "LululemonWundermost/411A3597.jpg",
-      "LululemonWundermost/411A3704-Enhanced-NR-2.jpg",
-      "LululemonWundermost/411A3716-Enhanced-NR.jpg",
-      "LululemonWundermost/411A3788.jpg",
-      "LululemonWundermost/411A6538.jpg",
-      "LululemonWundermost/411A6546.jpg",
-      "LululemonWundermost/411A6562-Enhanced-NR.jpg",
-      "LululemonWundermost/411A6581.jpg",
-    ]}
+    photoFolder="LululemonWundermost"
   >
     Lululemon tapped
     CoC to oversee the creation of a one-of-a-kind New York City
@@ -49,7 +32,8 @@ const Lululemon = () => (
     a space in a landmarked building in SoHo, securing the
     necessary permits to paint the exterior green and turn the
     site into a neon beacon for the Lululemon brand on Manhattan’s
-    chic West Broadway shopping strip. Inside, we were tasked with
+    chic West Broadway shopping strip.<br />
+    Inside, we were tasked with
     the build, design and creative development of the "Gallery of
     Softness" — a space activating the Ultra Soft Nulu fabric
     through props, mannequins and even the walls, for maximum

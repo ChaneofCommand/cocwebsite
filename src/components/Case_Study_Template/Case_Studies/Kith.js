@@ -12,11 +12,7 @@ const Kith = () => (
       { label: "Duration", value: "40 days" },
       { label: "Audience", value: "Kith Shoppers" },
     ]}
-    photos={[
-      "KITH/KITH1.jpg",
-      "KITH/KITH2.jpg",
-      "KITH/KITH3.jpg",
-    ]}
+    photoFolder="KITH"
   >
     CoC worked with
     celebrated streetwear brand KITH to build a custom, holiday

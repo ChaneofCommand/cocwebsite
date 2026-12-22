@@ -13,26 +13,7 @@ const Brown = () => (
       { label: "Audience", value: "VIP/Media" },
       { label: "Talent", value: "Master Blender, Dr. Rachel Barrie" },
     ]}
-    photos={[
-      "Brown/180320_BenRiach_APINES_6761.jpg",
-      "Brown/180320_BenRiach_APINES_6849.jpg",
-      "Brown/180320_BenRiach_APINES_6856.jpg",
-      "Brown/180320_BenRiach_APINES_6886.jpg",
-      "Brown/180320_BenRiach_APINES_6899.jpg",
-      "Brown/180320_BenRiach_APINES_6909.jpg",
-      "Brown/180320_BenRiach_APINES_6938.jpg",
-      "Brown/180320_BenRiach_APINES_6940.jpg",
-      "Brown/180320_BenRiach_APINES_6949.jpg",
-      "Brown/180320_BenRiach_APINES_6994.jpg",
-      "Brown/180320_BenRiach_APINES_7001.jpg",
-      "Brown/180320_BenRiach_APINES_7015.jpg",
-      "Brown/180320_BenRiach_APINES_7031.jpg",
-      "Brown/180320_BenRiach_APINES_7033.jpg",
-      "Brown/180320_BenRiach_APINES_7048.jpg",
-      "Brown/180320_BenRiach_APINES_7058.jpg",
-      "Brown/180320_BenRiach_APINES_7081.jpg",
-      "Brown/180320_BenRiach_APINES_7089.jpg",
-    ]}
+    photoFolder="Brown"
   >
     Liquor
     distributor Brown-Forman tapped CoC to organize VIP/media

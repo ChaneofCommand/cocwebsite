@@ -52,48 +52,7 @@ const HipHop = () => (
       },
     ]}
     videos={["Videos/INSTAREEL_HIPHOP_50.mp4", "Videos/HipHop2.mp4"]}
-    photos={[
-      "HipHop/1692812693709.jpg",
-      "HipHop/A49U0269.jpg",
-      "HipHop/A49U0272.jpg",
-      "HipHop/A49U0300.jpg",
-      "HipHop/A49U0308.jpg",
-      "HipHop/A49U0333.jpg",
-      "HipHop/A49U0359.jpg",
-      "HipHop/A49U0370.jpg",
-      "HipHop/A49U0384.jpg",
-      "HipHop/HHTI_LA-104.jpg",
-      "HipHop/HHTI_LA-106.jpg",
-      "HipHop/HHTI_LA-121.jpg",
-      "HipHop/HHTI_LA-141.jpg",
-      "HipHop/HHTI_LA-155.jpg",
-      "HipHop/HHTI_LA-156.jpg",
-      "HipHop/HHTI_LA-166.jpg",
-      "HipHop/HHTI_LA-175.jpg",
-      "HipHop/HHTI_LA-191.jpg",
-      "HipHop/HHTI_LA-195.jpg",
-      "HipHop/HHTI_LA-217.jpg",
-      "HipHop/HHTI_LA-22.jpg",
-      "HipHop/HHTI_LA-220.jpg",
-      "HipHop/HHTI_LA-265.jpg",
-      "HipHop/HHTI_LA-29.jpg",
-      "HipHop/HHTI_LA-290.jpg",
-      "HipHop/HHTI_LA-295.jpg",
-      "HipHop/HHTI_LA-314.jpg",
-      "HipHop/HHTI_LA-316.jpg",
-      "HipHop/HHTI_LA-32.jpg",
-      "HipHop/HHTI_LA-334.jpg",
-      "HipHop/HHTI_LA-336.jpg",
-      "HipHop/HHTI_LA-37.jpg",
-      "HipHop/HHTI_LA-452.jpg",
-      "HipHop/HHTI_LA-467.jpg",
-      "HipHop/HHTI_LA-471.jpg",
-      "HipHop/HHTI_LA-473.jpg",
-      "HipHop/HHTI_LA-49.jpg",
-      "HipHop/HHTI_LA-81.jpg",
-      "HipHop/HHTI_LA-83.jpg",
-      "HipHop/HHTI_LA-96.jpg",
-    ]}
+    photoFolder="HipHop"
   >
     Media brand Mass
     Appeal tapped CoC to develop “Hip-Hop 'Til Infinity,” an
@@ -102,11 +61,13 @@ const HipHop = () => (
     never-before-seen artifacts for the exhibition and producing
     highly Instagrammable ‘surprise and delight’ props, taking
     guests on an immersive journey through hip-hop’s different
-    eras and regions. After launching the exhibition at Hall Des
+    eras and regions.<br />
+    After launching the exhibition at Hall Des
     Lumières during New York City’s #HipHop50 celebrations in
     August 2023, the exhibition went bigger and better in Los
     Angeles with a four-month activation that kicked off just
-    before the start of Grammy season in January 2024. CoC helped
+    before the start of Grammy season in January 2024.<br />
+    CoC helped
     curate artifacts for the museum, developed the design for and
     oversaw the buildout of the raw site, procuring vendors and
     overseeing buildout of new installations including a
@@ -114,7 +75,8 @@ const HipHop = () => (
     and Snoop Dogg's 'Doggy Den,' dedicated to the 30 year
     anniversary of Doggystyle. CoC also managed partnerships with
     Morrison Hotel Galleries and photographer Estevan Oriol to
-    round out the exhibit. In addition to ticket sales and social
+    round out the exhibit.<br />
+    In addition to ticket sales and social
     media buzz, the pop-up produced massive retail sales via the
     carefully merchandised gift shop.
   </CaseStudyPage>
