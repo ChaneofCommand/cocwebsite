@@ -1,7 +1,24 @@
 import styled from "styled-components";
 
+// Outer page wrapper (formerly Case_Study_Images/BOP_PHOTOS.js).
+export const PageWrapper = styled.div`
+  width: 100%;
+  margin-bottom: 4%;
+  padding-bottom:3%;
+  
+  margin-top:-3%;
+  height:auto @media screen and (max-width: 1000px) {
+  }
+  @media screen and (max-width: 768px) {
+    margin-top:0;
+   
+  }
+  @media screen and (max-width: 420px) {
+  }
+`;
 
-export const PhotoDiv = styled.div`
+// Top section; shows the hero image behind the text (formerly Case_Study_Images/AMAZON_PHOTOS.js).
+export const HeroSection = styled.div`
   background-image: url('');
   background-repeat: no-repeat;
   background-size: cover;

@@ -287,8 +287,11 @@ export const NavCoCLogo = styled.img`
   }
 `;
 
-export const MobileIcon = styled.div`
+export const MobileIcon = styled.button`
   display: none;
+  padding: 0;
+  border: none;
+  background: none;
   transition: all 0.2s ease-in-out;
 
   @media screen and (max-width: 48rem) { /* 768px */

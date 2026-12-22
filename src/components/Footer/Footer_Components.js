@@ -39,23 +39,23 @@ export const FooterLinksContainer = styled.div`
 export const FooterLinksWrapper = styled.div`
   display: grid;
   width: 100%;
-  grid-template-columns: 6.2% 36.5% 10% 41.1% 6.2%; /* More explicit than grid-auto-columns */
+  grid-template-columns: 6.2fr 36.5fr 10fr 41.1fr 6.2fr; /* fr, not %, so the gaps fit inside 100% */
   grid-template-areas: 'col1 col2 col3 col4 col5';
   gap: 0.5rem; /* Added gap for better spacing */
   box-sizing: border-box;
 
   @media screen and (max-width: 48rem) { /* 768px */
-    grid-template-columns: 6.7% 50% 6.6% 30% 6.7%;
+    grid-template-columns: 6.7fr 50fr 6.6fr 30fr 6.7fr;
     gap: 0.375rem;
   }
 
   @media screen and (max-width: 31.25rem) { /* 500px - Added intermediate breakpoint */
-    grid-template-columns: 5% 45% 10% 35% 5%;
+    grid-template-columns: 5fr 45fr 10fr 35fr 5fr;
     gap: 0.25rem;
   }
 
   @media screen and (max-width: 26.25rem) { /* 420px */
-    grid-template-columns: 2% 48% 0% 48% 2%; /* Simplified for small screens */
+    grid-template-columns: 2fr 48fr 0fr 48fr 2fr; /* Simplified for small screens */
     grid-template-areas: 'col1 col2 col3 col4 col5';
   }
 `;

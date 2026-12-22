@@ -94,7 +94,7 @@ function App() {
           <Route path="/accenture" element={<Accenture />} />
           <Route path="/wnba" element={<WNBA />} />
           <Route path="/camouflage" element={<Camouflage />} />
-          <Route path="/bape-kidsuper" element={<BapeXKidSuper />} />
+          <Route path="/bapexkidsuper" element={<BapeXKidSuper />} />
         </Routes>
         <Footer />
       </HashRouter>

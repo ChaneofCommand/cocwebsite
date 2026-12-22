@@ -330,6 +330,39 @@ const Gallery = () => {
         "All"
       ],
     },
+
+    {
+      photolink:   "Thumbnails/bapexkidsuper.png",
+      index: "21",
+      link:        "/bapexkidsuper",
+      text:          "BAPE <br>X<br>KIDSUPER<br>SCREENPRINTING<br>CLASS",
+      keywords: [
+        "Registration",
+        "Talent Wrangling",
+        "Staffing",
+        "Operations",
+        "Retail",
+        "Design",
+        "All"
+      ],
+    },
+
+    {
+      photolink:   "Thumbnails/WNBABBALLS.webp",
+      index: "22",
+      link:        "/wnba",
+      text:          "WNBA<br>LINE'EM UP",
+      keywords: [
+        "Registration",
+        "Talent Wrangling",
+        "Staffing",
+        "Operations",
+        "Retail",
+        "Design",
+        "All"
+      ],
+    },
+
     // Add more photo paths as needed
   ];
   useEffect(() => {
@@ -351,9 +384,13 @@ const Gallery = () => {
 
         // Only update state if component is still mounted
         if (isMounted) {
-          // Filter out null values from failed image loads
-          const validImageUrls = imageUrls.filter(url => url !== null);
-          setImages(validImageUrls);
+          // Keep each URL with its project so titles and links always match,
+          // and leave out projects whose image failed to load
+          setImages(
+            photoPaths
+              .map((project, i) => ({ ...project, url: imageUrls[i] }))
+              .filter((project) => project.url)
+          );
         }
       } catch (error) {
         console.error("Error in loadGalleryImages:", error);
@@ -367,19 +404,10 @@ const Gallery = () => {
       isMounted = false;
     };
   }, []);
-  const [selectedKeyword, setSelectedKeyword] = useState(null);
-  const location = useLocation();
-  const selectedKeywordFromLocation = location.state?.selectedKeyword ;
-  const handleFilterByKeyword = (keyword) => {
-    setSelectedKeyword(keyword);
-  };
-useEffect(() => {
-  if (selectedKeywordFromLocation && selectedKeyword !== selectedKeywordFromLocation) {
-    setSelectedKeyword(selectedKeywordFromLocation);
-  }
-}, [selectedKeywordFromLocation, selectedKeyword]);
+  // The menus set the filter when they navigate here
+  const selectedKeyword = useLocation().state?.selectedKeyword;
   const filteredImages = selectedKeyword && selectedKeyword !== "All"
-  ? images.filter((image, index) => photoPaths[index].keywords.includes(selectedKeyword))
+  ? images.filter((project) => project.keywords.includes(selectedKeyword))
   : images;
   return (
     <>
@@ -395,11 +423,11 @@ useEffect(() => {
         <Column1 />
         <Column2>
           <GalleryWrapper>
-            {filteredImages.map((image, index) => (
-              <Anchor key={index} to={photoPaths[index].link}>
-                <GalleryProject13 style={{ backgroundImage: `url(${image})` }}>
+            {filteredImages.map((project) => (
+              <Anchor key={project.link} to={project.link}>
+                <GalleryProject13 style={{ backgroundImage: `url(${project.url})` }}>
                   <HoverDiv>
-                    <HoverDiv2 dangerouslySetInnerHTML={{ __html: photoPaths[index].text }} />
+                    <HoverDiv2 dangerouslySetInnerHTML={{ __html: project.text }} />
                   </HoverDiv>
                 </GalleryProject13>
               </Anchor>
