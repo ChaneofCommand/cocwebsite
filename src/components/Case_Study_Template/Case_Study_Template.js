@@ -210,7 +210,7 @@ export const AboutWrapper = styled.div`
   }
 
   @media screen and (max-width: 31.25rem) { /* 500px */
-    grid-template-columns: 0.75rem minmax(0, 1fr) 0.75rem;
+    grid-template-columns: 0 minmax(0, 1fr) 0; /* the hero image runs edge to edge */
     margin: clamp(1.5rem, 3vh, 2rem) 0 clamp(0.5rem, 1vh, 1rem) 0;
   }
 `;
@@ -257,7 +257,7 @@ export const AboutWrapper2 = styled.div`
   }
 
   @media screen and (max-width: 31.25rem) { /* 500px */
-    grid-template-columns: 1.5rem minmax(0, 1fr) 1.5rem;
+    grid-template-columns: 0.75rem minmax(0, 1fr) 0.75rem;
     margin: clamp(1.5rem, 3vh, 2rem) 0 clamp(0.5rem, 1vh, 1rem) 0;
   }
 `;
@@ -310,6 +310,11 @@ export const ColumnA2B = styled.div`
   align-items: center;
   padding: clamp(1rem, 3vw, 2rem);
   box-sizing: border-box;
+
+  @media screen and (max-width: 31.25rem) { /* 500px */
+    padding-left: 0; /* give the photos the full width */
+    padding-right: 0;
+  }
 `;
 
 export const ColumnA3 = styled.div`
@@ -431,6 +436,13 @@ export const Imagebox = styled.div`
   padding: clamp(0.25rem, 1vw, 0.5rem); /* Decreased padding */
   box-sizing: border-box;
   overflow: hidden;
+
+  /* Tablets and phones: two photos per row, filling the width */
+  @media screen and (max-width: 64rem) { /* 1024px */
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0;
+  }
 `;
 
 export const Image = styled.img`
@@ -447,19 +459,16 @@ export const Image = styled.img`
     box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.3);
   }
 
-  @media screen and (max-width: 48rem) { /* 768px */
-    width: clamp(9rem, 22vw, 13.3125rem); /* 144px - 213px */
-    height: clamp(9rem, 22vw, 13.3125rem);
-  }
+  @media screen and (max-width: 64rem) { /* 1024px, sized by the Imagebox grid */
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
 
-  @media screen and (max-width: 31.25rem) { /* 500px */
-    width: clamp(8rem, 40vw, 12.75rem); /* 128px - 204px */
-    height: clamp(8rem, 40vw, 12.75rem);
-  }
-
-  @media screen and (max-width: 26.25rem) { /* 420px */
-    width: clamp(7rem, 35vw, 10.125rem); /* 112px - 162px */
-    height: clamp(7rem, 35vw, 10.125rem);
+    /* With an odd number of photos, the last one fills its row */
+    &:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      aspect-ratio: 3 / 2;
+    }
   }
 `;
 
