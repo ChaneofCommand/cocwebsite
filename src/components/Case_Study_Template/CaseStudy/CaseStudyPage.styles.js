@@ -41,8 +41,7 @@ export const HeroSection = styled.div`
   @media screen and (max-width:500px){
     grid-auto-columns: 100%;
     grid-template-areas:  ' col2A ';
-    padding-top:0;
-    padding-bottom:0;
+    padding: 2.5rem 0.75rem; /* keeps the hero image visible around the text */
   }
   @media screen and (max-width: 420px) {
     margin-bottom:3%;
